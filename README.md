@@ -17,13 +17,13 @@ Blackboxes haben mich schon immer fasziniert — Systeme, bei denen man nur an R
 
 | Datum | Post |
 |-------|------|
-| Apr 2026 | [Google Search Central Live Toronto 2026: Was Google über SEO, KI und die Zukunft der Suche verrät](https://www.afaik.de/google-search-central-toronto-2026/) |
-| Apr 2026 | [GEO in der Praxis: Wie B2B-Unternehmen in generativen Suchsystemen sichtbar werden](https://www.afaik.de/geo-b2b-praxis/) |
-| Apr 2026 | [Review der Wix/Peec-Analyse zu LLM-Zitationen & GEO](https://www.afaik.de/review-der-wix-peec-analyse/) |
-| Apr 2026 | [„High-Stakes Purchases in AI Mode“: Was man wirklich daraus lesen kann – und was nicht](https://www.afaik.de/high-stakes-purchases/) |
-| Mär 2026 | [Kevin Indigs Teil 3 zur AI-Visibility: gute Beobachtungen, zu große Schlussfolgerungen](https://www.afaik.de/teil-3-zur-ai-visibility-studie/) |
-| Mär 2026 | [Update zur „1,2-Millionen“-Studie: Was Teil 2 über ChatGPT-Quellen wirklich zeigt](https://www.afaik.de/studie-teil-2-chatgpt-quellen/) |
-| Mär 2026 | [KI-Software ist wie ein Filmset](https://www.afaik.de/ki-software-ist-wie-ein-filmset/) |
+| Jun 2026 | [Vom Bauchgefühl zur Evidenz: Warum GEO wissenschaftlicher arbeiten muss](https://www.afaik.de/wissenschaft-im-geo/) |
+| Mai 2026 | [Habe ich mich bei der llms.txt geirrt? Drei Signale, die das Bild verschieben.](https://www.afaik.de/llms-txt-agentic-search/) |
+| Mai 2026 | [Mit Schema.org in den Knowledge Graph der KI-Suche?](https://www.afaik.de/schema-org-knowledge-graph-ki-suche/) |
+| Mai 2026 | [Google I/O 2026: Warum Search nicht mehr Search ist – und warum SEO seine Messlatte verliert](https://www.afaik.de/google-io-2026/) |
+| Mai 2026 | [Harness Engineering: Wie wir KI-Agenten zuverlässiger machen – aber nicht unfehlbar](https://www.afaik.de/harness-engineering/) |
+| Mai 2026 | [ARC-AGI-3: Haben GPT-5.5 und Opus 4.7 wirklich so schlecht abgeschnitten – oder wurde ihnen nur nicht genug geholfen?](https://www.afaik.de/arc-agi-3-haben-gpt-5-5-und-opus-4-7-wirklich-so-schlecht-abgeschnitten/) |
+| Mai 2026 | [KI ist wie der Knopf im Aufzug](https://www.afaik.de/ki-ist-wie-der-knopf-im-aufzug/) |
 
 Mehr auf [afaik.de](https://www.afaik.de)
 
@@ -42,7 +42,7 @@ Ich arbeite an Tools rund um KI, Datenanalyse und Webentwicklung:
 
 - [gio-pilot-study](https://github.com/kaispriestersbach/gio-pilot-study) — Replikationscode für die GIO-Pilotstudie
 - [kidsgpt.eu](https://github.com/kaispriestersbach/kidsgpt.eu) — DSGVO-konforme KI-Prompt-Bibliothek für Kinder
-- [pii-shield-extension](https://github.com/kaispriestersbach/pii-shield-extension) — experimenteller, nicht stabiler Forschungsprototyp einer Chrome Extension, die PII vor dem Einfügen in KI-Chatbots erkennen und anonymisieren soll. Nicht für den produktiven Einsatz empfohlen. Implementiert sind Chrome Built-in AI (Gemini Nano) und OpenAIs Privacy Filter/PII-Modell.
+- [pii-shield-extension](https://github.com/kaispriestersbach/pii-shield-extension) — eingestellter individueller Forschungsprototyp einer Chrome Extension zur Erkennung und Anonymisierung von PII vor dem Einfügen in KI-Chatbots. Wird nicht mehr gepflegt; die im Team weiterentwickelte Version ist [dfki-dsa/pii-guardrail-browser-extension](https://github.com/dfki-dsa/pii-guardrail-browser-extension).
 
 ## Kontakt
 
